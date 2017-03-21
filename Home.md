@@ -1,4 +1,3 @@
 Welcome to the intervention wiki!
 
-
-French - Documentation
+[[Consultez la documentation en Français en cliquant ici !|French---Documentation]]
