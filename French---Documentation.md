@@ -3,6 +3,9 @@ Plugin Crédits : Documentation Utilisateur
 
 :::info
 Cette documentation est située dans le répertoire ***docs*** du plugin
+Date de	mise à jour de la documentation	: 21/03/2017
+Version	applicable du plugin pour cette documentation : 1.0.4
+Version	minimale de GLPi compatible : 9.1.2
 :::
 
 Ce plugin vous permet de déclarer et suivre (par entité) les consommations de différents coupons de crédits directement à partir du formulaire Ticket.
